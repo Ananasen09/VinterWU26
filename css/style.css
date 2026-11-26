@@ -1,1 +1,67 @@
-/* Här skrivs all din CSS */
+#grider{
+    grid-template-columns: 25% 1fr;
+    grid-template-rows: 20% 30% 10% 20%;
+    display: grid;
+    height: 300vh;
+    width: 100vw;
+    gap: 7px;
+    padding: 3%; 
+    background-color: rgb(0, 0, 0);
+    box-sizing: border-box;
+    grid-template-areas:
+    'hd hd'
+    'mn mn'
+    'as nv'
+    'as nv'
+    'ft ft';
+}
+header, div, section, nav, main, footer,aside {
+
+    border-radius: 20px;
+}
+header{
+    grid-area: hd;
+    background-color: aqua;
+    
+    
+    
+    
+    
+    
+    
+}
+aside{
+    grid-area: as;
+    
+    background-color: aqua;
+}
+main{
+    grid-area: mn;
+    background-color: aqua;
+    
+    }
+
+   
+   
+
+
+
+
+    
+    
+
+footer{
+    grid-area: ft;
+  
+}
+
+nav{
+    grid-area: nv;
+    background-color: aqua;
+    
+}
+
+
+
+
+
