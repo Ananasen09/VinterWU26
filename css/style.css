@@ -1,27 +1,69 @@
 #grider{
-    grid-template-columns: 25% 1fr;
-    grid-template-rows: 20% 30% 10% 20%;
+    grid-template-columns: 20% 60% 20%;
+    grid-template-rows: 30% 30% 10% 20% 10%;
     display: grid;
-    height: 300vh;
+    height: 280vh;
     width: 100vw;
-    gap: 7px;
+    gap: 15px;
     padding: 3%; 
-    background-color: rgb(0, 0, 0);
+    background-color: rgba(240, 126, 38, 1);
     box-sizing: border-box;
     grid-template-areas:
-    'hd hd'
-    'mn mn'
-    'as nv'
-    'as nv'
-    'ft ft';
+    'hd hd hd'
+    'as mn si'
+    'as nv si'
+    'as nv si'
+    'ft ft ft';
 }
-header, div, section, nav, main, footer,aside {
+header, div, section, nav, main, footer,aside, side {
 
-    border-radius: 20px;
+    border-radius: 100px;
 }
+
+h1 {
+font-size: 5rem;
+text-align: center;
+color:rgb(255, 255, 255);
+font-family: "Lobster", sans-serif;
+margin-top: 17%;
+}
+
+h3 {
+font-size: 2 rem;
+text-align: center;
+color:rgb(255, 255, 255);
+margin-top: 1%;
+}
+
+h2 {
+    font-size: 2 rem;
+    text-align: center;
+    color:rgb(255, 255, 255);
+    margin-top: 25%;
+    }
+
+
+
+
+
+
+
+
 header{
     grid-area: hd;
-    background-color: aqua;
+    background-color: rgba(240, 126, 38, 1);
+    background-image: url(../img/Fin.png);
+    background-size: cover;
+    padding: 3%;
+
+    
+    
+    
+    
+    .countainer {
+        display: flex;
+    }
+    
     
     
     
@@ -33,12 +75,22 @@ header{
 aside{
     grid-area: as;
     
-    background-color: aqua;
+    background-color: rgb(99, 51, 15);
+    
 }
 main{
     grid-area: mn;
-    background-color: aqua;
+    background-color: rgb(60, 54, 50);
+    background-image:url(../img/c5b4b4c0-9a37-403b-b6a8-0a38ee463d33.png) ;
+    background-size: cover;
     
+    
+    }
+
+side{
+        grid-area: si;
+        
+        background-color: rgb(139, 63, 5);
     }
 
    
@@ -52,12 +104,18 @@ main{
 
 footer{
     grid-area: ft;
+    background-color: rgb(38, 41, 240);
   
 }
 
 nav{
     grid-area: nv;
-    background-color: aqua;
+    background-color: rgb(240, 38, 38);
+    padding: 3%;
+    background-image: url(../img/blurig.webp);
+    text-align: center;
+    background-size: cover;
+
     
 }
 
